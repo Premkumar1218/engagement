@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engagement Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Noto+Sans+Telugu:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <!-- Loading screen -->
+  <div id="loader" class="loader-screen" aria-live="polite" aria-label="Loading invitation">
+    <div class="loader-bg-glow lg1"></div>
+    <div class="loader-bg-glow lg2"></div>
+
+    <div class="loader-mandala mandala-outer" aria-hidden="true"></div>
+    <div class="loader-mandala mandala-inner" aria-hidden="true"></div>
+    <div class="loader-mandala mandala-core" aria-hidden="true"></div>
+
+    <div class="loader-sparkles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="loader-content">
+      <p class="loader-blessing">॥ ఓం శ్రీ గణేశాయ నమః ॥</p>
+      <div class="loader-om pulse-glow">ఓం</div>
+
+      <div class="loader-names">
+        <span class="loader-name name-left">Harish</span>
+        <span class="loader-amp">&amp;</span>
+        <span class="loader-name name-right">Navya</span>
+      </div>
+
+      <p class="loader-tagline">Engagement Invitation</p>
+
+      <div class="loader-bar">
+        <div class="loader-progress" id="loaderProgress"></div>
+      </div>
+      <p class="loader-status" id="loaderStatus">Preparing your invitation...</p>
+    </div>
+  </div>
+
+  <div class="video-bg">
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <div class="gradient-orbit go1"></div>
+    <div class="gradient-orbit go2"></div>
+    <div class="gradient-orbit go3"></div>
+    <div class="light-ray ray1"></div>
+    <div class="light-ray ray2"></div>
+    <div class="film-grain"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <main class="invitation-wrapper" aria-hidden="true">
+    <article class="invitation-card">
+      <div class="card-glow" aria-hidden="true"></div>
+      <div class="border-shimmer" aria-hidden="true"></div>
+
+      <header class="card-header animate-in" style="--delay: 0.1s">
+        <p class="sanskrit-blessing">॥ ఓం శ్రీ గణేశాయ నమః ॥</p>
+        <div class="om-symbol pulse-glow" aria-hidden="true">ఓం</div>
+        <p class="invitation-label">With the blessings of our families, we invite you to celebrate</p>
+        <h1 class="event-title shimmer-text">Engagement Ceremony</h1>
+        <div class="divider">
+          <span class="divider-dot pulse-dot"></span>
+          <span class="divider-line flow-line"></span>
+          <span class="divider-lotus spin-lotus">✿</span>
+          <span class="divider-line flow-line reverse"></span>
+          <span class="divider-dot pulse-dot"></span>
+        </div>
+      </header>
+
+      <section class="couple-section animate-in" style="--delay: 0.3s">
+        <div class="couple-names">
+          <div class="name-block groom float-soft">
+            <span class="name-label">Groom</span>
+            <h2 class="name">Harish</h2>
+            <p class="parent-line">S/o Mr. &amp; Mrs. Ramesh Kumar</p>
+          </div>
+
+          <div class="and-symbol" aria-hidden="true">
+            <span class="and-text">&amp;</span>
+            <div class="diya" title="Diya">
+              <span class="flame"></span>
+              <span class="flame-glow"></span>
+            </div>
+          </div>
+
+          <div class="name-block bride float-soft delay">
+            <span class="name-label">Bride</span>
+            <h2 class="name">Navya</h2>
+            <p class="parent-line">D/o Mr. &amp; Mrs. Sunil Sharma</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="details-section animate-in" style="--delay: 0.5s">
+        <div class="detail-card glow-card">
+          <span class="detail-icon bounce-icon">📅</span>
+          <h3>Date</h3>
+          <p class="detail-main">Sunday, 15 June 2026</p>
+          <p class="detail-sub">శుభ ముహూర్తం</p>
+        </div>
+
+        <div class="detail-card glow-card">
+          <span class="detail-icon bounce-icon delay1">🕉</span>
+          <h3>Time</h3>
+          <p class="detail-main">10:00 AM onwards</p>
+          <p class="detail-sub">ఉంగరాల మార్పిడి · పూజ · వేడుకలు</p>
+        </div>
+
+        <div class="detail-card glow-card">
+          <span class="detail-icon bounce-icon delay2">📍</span>
+          <h3>Venue</h3>
+          <p class="detail-main">Grand Banquet Hall</p>
+          <p class="detail-sub">123 Temple Road, Bengaluru<br />Karnataka – 560001</p>
+        </div>
+      </section>
+
+      <section class="program-section animate-in" style="--delay: 0.7s">
+        <h3 class="program-title">Ceremony Highlights</h3>
+        <ul class="program-list">
+          <li><span class="time">09:30 AM</span> Ganesh Puja &amp; Welcome</li>
+          <li><span class="time">10:00 AM</span> Ring Exchange Ceremony</li>
+          <li><span class="time">11:00 AM</span> Blessings from Elders</li>
+          <li><span class="time">12:30 PM</span> Lunch &amp; Celebrations</li>
+        </ul>
+      </section>
+
+      <footer class="card-footer animate-in" style="--delay: 0.9s">
+        <p class="footer-blessing telugu">సపరివార సాదర ఆహ్వానం</p>
+        <p class="footer-note">Your gracious presence will add joy to our celebration.<br />Kindly grace the occasion with your blessings.</p>
+        <div class="footer-divider flow-line wide" aria-hidden="true"></div>
+        <p class="rsvp">RSVP: +91 98765 43210 · family@example.com</p>
+      </footer>
+    </article>
+  </main>
+
+  <script src="effects.js"></script>
+</body>
+</html>
